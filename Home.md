@@ -36,6 +36,11 @@ http://mha.ohio.gov/Portals/0/assets/Regulation/LicensureAndCertification/sample
 Mental Health and Addiction Services - Medical Necessity Presentation:  
 http://mha.ohio.gov/Portals/0/assets/Regulation/LicensureAndCertification/medical-necessity-presentation-20100405.pdf
 
+### SOAP Notes Examples and Tutorials
+
+Examples.com - Psychiatric SOAP Note
+https://www.examples.com/business/soap-note.html
+
 Sample SOAP note on depression:  
 http://intranet.vcom.vt.edu/clinical/Clinical_Rotation_&_Department_Information/Resources/dept_PSYCH/SupplementalDocuments/The%20Psychiatric%20SOAP%20Note.pdf
 

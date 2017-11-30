@@ -24,6 +24,9 @@ http://bjp.rcpsych.org/content/138/5/381
 The characteristics of the suicide attempter according to the onset time of the suicidal ideation  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4696195/  
 
+Prevalence and characteristics of suicide attempters and ideators among acutely admitted psychiatric hospital patients in northwest Russia and northern Norway  
+https://bmcpsychiatry.biomedcentral.com/articles/10.1186/s12888-015-0545-3  
+
 Distinctive clinical characteristics and suicidal tendencies of patients with anxious depression.  
 https://www.ncbi.nlm.nih.gov/pubmed/21206246  
 

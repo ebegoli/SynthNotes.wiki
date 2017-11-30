@@ -10,8 +10,32 @@
 
 ## References
 
+### Patient Model and Characteristics of the Patients
 
-## References
+Risk Factors and Warning Signs  
+https://afsp.org/about-suicide/risk-factors-and-warning-signs/  
+
+Clinical and Sociodemographic Characteristics Associated With Suicidal Ideation in Depressed Outpatients  
+http://journals.sagepub.com/doi/pdf/10.1177/070674371305800209  
+
+Some familial and clinical characteristics of female suicidal psychiatric patients.  
+http://bjp.rcpsych.org/content/138/5/381  
+
+The characteristics of the suicide attempter according to the onset time of the suicidal ideation  
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4696195/  
+
+Distinctive clinical characteristics and suicidal tendencies of patients with anxious depression.  
+https://www.ncbi.nlm.nih.gov/pubmed/21206246  
+
+Personality traits associated with suicidal behaviors in patients with depression: the CRESCEND study.  
+https://www.ncbi.nlm.nih.gov/pubmed/24794639  
+
+### Physician Model
+
+Physicians' Characteristics Associated with Exploring Suicide Risk among Patients with Depression: A French Panel Survey of General Practitioners  
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080797  
+
+### Progress Notes
 
 THE CLINICIAN’S GUIDE TO WRITING TREATMENT PLANS AND PROGRESS NOTES:  
 https://www.sccgov.org/sites/dads/Adult%20System%20of%20Care%20Policy%20-%20Procedure/Documents/Clinician_Gde_toolkit.pdf  

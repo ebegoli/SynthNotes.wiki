@@ -82,5 +82,9 @@ http://www.atanet.org/chronicle-online/cover-feature/soap-notes-getting-down-and
 
 #### How to structure notes  
 
+Learning to Write Case Notes using the SOAP Format:  
+http://www.unm.edu/~clinic/Procedures/Forms/soap%20notes.pdf  
+
+
 OWL Guideline on the general abbreviations  
 https://owl.english.purdue.edu/owl/resource/1003/01/  

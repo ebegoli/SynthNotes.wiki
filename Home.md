@@ -79,3 +79,8 @@ https://cchs.ua.edu/wp-content/blogs.dir/1/files/2011/02/Patient_Write-up_Exampl
 
 SOAP Notes: Getting Down and Dirty with Medical Translation: 
 http://www.atanet.org/chronicle-online/cover-feature/soap-notes-getting-down-and-dirty-with-medical-translation/#sthash.tdJHWoI2.r86xSPp6.dpbs
+
+#### How to structure notes  
+
+OWL Guideline on the general abbreviations  
+https://owl.english.purdue.edu/owl/resource/1003/01/  

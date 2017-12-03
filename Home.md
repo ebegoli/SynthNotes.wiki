@@ -8,7 +8,9 @@ The objective of this project is to generate synthetic SOAP-formatted notes that
 
 ## Approach 
 
-### Simple Generation from Randomly Selected Values and Templates
+### Simple Generation from Template Text, and Randomly Selected Templated Values
+
+Develop the foundation of the note content by using [this](https://github.com/ebegoli/SynthNotes/wiki/References#templates) material as a template.  
 
 ### Generation of Narrative from Examples and with Consistent Random Values
 

@@ -1,5 +1,9 @@
 # A Generator of SOAP-formated Notes for Major Depressive Disorders
 
+## Research Plan
+
+See here: [Research-Plan](Research Plan)
+
 ## Introduction
 
 ## Background

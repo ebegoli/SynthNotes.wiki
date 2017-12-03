@@ -10,6 +10,8 @@ The objective of this project is to generate synthetic SOAP-formatted notes that
 
 ### Simple Generation from Randomly Selected Values and Templates
 
+### Generation of Narrative from Examples and with Consistent Random Values
+
 The objective is to have some generic text and make it a little bit more customizable
 For example:  
   

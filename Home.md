@@ -10,6 +10,8 @@ The objective of this project is to generate synthetic SOAP-formatted notes that
 
 ### Simple Generation from Randomly Selected Values and Templates
 
+See 
+
 ### Modeling of the Disease, Patient, and Physician Characteristics
 
 ### Generation and Validation with Actual Notes 

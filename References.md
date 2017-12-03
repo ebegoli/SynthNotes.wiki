@@ -53,9 +53,11 @@ http://mha.ohio.gov/Portals/0/assets/Regulation/LicensureAndCertification/medica
 
 # SOAP Notes Examples and Tutorials
 
-**University of Chicago - SOAP note template for depression**
+## Templates 
+University of Chicago - SOAP note template for depression  
 http://psychclerk.bsd.uchicago.edu/soapnote.pdf
 
+## Examples 
 Examples.com - Psychiatric SOAP Note
 https://www.examples.com/business/soap-note.html
 

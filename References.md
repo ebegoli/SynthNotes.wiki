@@ -21,6 +21,13 @@ https://www.ncbi.nlm.nih.gov/pubmed/21206246
 Personality traits associated with suicidal behaviors in patients with depression: the CRESCEND study.  
 https://www.ncbi.nlm.nih.gov/pubmed/24794639  
 
+# Disease Model
+
+## Disease History
+
+Common background  
+https://patient.info/doctor/screening-for-depression-in-primary-care
+
 ## Treatments and Medications
 
 Commonly Prescribed Medications for Depression  

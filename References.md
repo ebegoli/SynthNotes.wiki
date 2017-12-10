@@ -21,6 +21,11 @@ https://www.ncbi.nlm.nih.gov/pubmed/21206246
 Personality traits associated with suicidal behaviors in patients with depression: the CRESCEND study.  
 https://www.ncbi.nlm.nih.gov/pubmed/24794639  
 
+## Treatments and Medications
+
+Commonly Prescribed Medications for Depression  
+http://www.brianquinnphd.com/Html/depression-medication.html
+
 # Physician Model
 
 Physicians' Characteristics Associated with Exploring Suicide Risk among Patients with Depression: A French Panel Survey of General Practitioners  

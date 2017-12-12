@@ -87,6 +87,9 @@ http://www.atanet.org/chronicle-online/cover-feature/soap-notes-getting-down-and
 Learning to Write Case Notes using the SOAP Format:  
 http://www.unm.edu/~clinic/Procedures/Forms/soap%20notes.pdf  
 
+Lamar University SOAP Notes:  
+https://www.lamar.edu/fine-arts-communication/_files/documents/speech-hearing/soap_notes.pdf  
+
 
 OWL Guideline on the general abbreviations  
 https://owl.english.purdue.edu/owl/resource/1003/01/  

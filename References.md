@@ -92,4 +92,16 @@ https://www.lamar.edu/fine-arts-communication/_files/documents/speech-hearing/so
 
 
 OWL Guideline on the general abbreviations  
-https://owl.english.purdue.edu/owl/resource/1003/01/  
+https://owl.english.purdue.edu/owl/resource/1003/01/
+
+# Natural Language Generation (NLG)
+(This list will grow but I'll have reviews for these up soon. I'll follow Sudarshan's annotated bibliography approach or something similar and provide a link to that.)
+
+Survey of the state of the art in NLG
+https://arxiv.org/pdf/1703.09902v1.pdf
+
+Neural Text Generation: A Practical Guide
+https://arxiv.org/pdf/1711.09534.pdf
+
+A Statistical NLG Framework for Aggregated Planning and Realization
+http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=81C76CE1241A597984FC2B063A807F42?doi=10.1.1.386.9672&rep=rep1&type=pdf

@@ -1,5 +1,18 @@
 # Research Plan 
 
+## Phase I - Version 1.0 release
+
+1. Migration, due 3/18
+
+2. Testing, due 3/23
+
+3. Release, due 3/26
+
+
+## Phase II - Version 2.0 release
+
+TBD
+
 ## Mass Generation of Random, Precise Notes (December)
 
 1. Generate subjective, objective, assessment, and plan notes from the templates and random, discrete values
